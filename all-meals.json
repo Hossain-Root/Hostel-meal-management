@@ -1,0 +1,68 @@
+[
+  {
+    "_id": "69b64824160fc66354478e91",
+    "date": "2026-03-17",
+    "studentId": "69b2cfa91fc06d01b45cfbb6",
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0,
+    "month": 3,
+    "total": 0,
+    "year": 2026
+  },
+  {
+    "_id": "69b64824160fc66354478e92",
+    "date": "2026-03-18",
+    "studentId": "69b2cfa91fc06d01b45cfbb6",
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0,
+    "month": 3,
+    "total": 0,
+    "year": 2026
+  },
+  {
+    "_id": "69b64cec160fc66354478f6a",
+    "date": "2026-03-01",
+    "studentId": "69b2cfa91fc06d01b45cfbb6",
+    "breakfast": 0.5,
+    "dinner": 1,
+    "lunch": 1,
+    "month": 3,
+    "total": 2.5,
+    "year": 2026
+  },
+  {
+    "_id": "69b64d56160fc66354478fb6",
+    "date": "2026-03-29",
+    "studentId": "69b2ce9c1fc06d01b45cfbb4",
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0,
+    "month": 3,
+    "total": 0,
+    "year": 2026
+  },
+  {
+    "_id": "69b64d5f160fc66354478fb8",
+    "date": "2026-03-28",
+    "studentId": "69b2ce9c1fc06d01b45cfbb4",
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0,
+    "month": 3,
+    "total": 0,
+    "year": 2026
+  },
+  {
+    "_id": "69b64d66160fc66354478fb9",
+    "date": "2026-03-27",
+    "studentId": "69b2ce9c1fc06d01b45cfbb4",
+    "breakfast": 0,
+    "dinner": 0,
+    "lunch": 0,
+    "month": 3,
+    "total": 0,
+    "year": 2026
+  }
+]
